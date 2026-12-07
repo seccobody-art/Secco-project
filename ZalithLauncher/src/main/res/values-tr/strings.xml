@@ -1236,7 +1236,7 @@
     <string name="guide_joystick_events_events_text2">Sadece oyunu kontrol etmek istiyorsanız “Tuş” bölümündeki gerçek tuş atamalarını düzenlemeniz yeterlidir</string>
     <string name="account_name_color">İsim rengi</string>
     <string name="account_name_color_reset">İsim rengini sıfırla</string>
-    <string name="datapack_manage">Datapack'ler</string>
+    <string name="datapack_manage">Datapack\'ler</string>
     <string name="datapack_manage_no_worlds">Dünya bulunamadı. Önce bir dünya oluştur.</string>
     <string name="datapack_manage_no_packs">Bu dünyada datapack yok. Bir .zip datapack içe aktar.</string>
     <string name="datapack_manage_delete_warning">\"%1$s\" silinsin mi? Bu işlem geri alınamaz.</string>
