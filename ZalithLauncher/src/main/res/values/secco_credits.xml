@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="secco_credits_button">Credits</string>
+    <string name="secco_credits_title">Credits</string>
+    <string name="secco_credits_body">Secco Launcher is an unofficial, modified version based on Zalith Launcher 2 (Copyright (C) 2025-2026 MovTery and contributors), distributed under the GPL-3.0 license.\n\nZalith Launcher 2 uses PojavLauncher as its launch core. Other open-source components, such as LWJGL, MobileGlues and the renderers, belong to their respective authors and licenses.\n\nSecco Launcher source code:\nhttps://github.com/seccobody-art/Secco-Launcher\n\nOriginal project:\nhttps://github.com/ZalithLauncher/ZalithLauncher2\n\nMinecraft is a trademark of Mojang Studios and Microsoft. Secco Launcher is not affiliated with Mojang or Microsoft.</string>
+    <string name="secco_unofficial_notice">Unofficial modified version of Zalith Launcher 2</string>
+</resources>
