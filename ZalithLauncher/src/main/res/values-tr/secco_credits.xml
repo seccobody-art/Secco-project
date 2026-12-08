@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="secco_credits_button">Krediler</string>
+    <string name="secco_credits_title">Krediler</string>
+    <string name="secco_credits_body">Secco Launcher, Zalith Launcher 2 (Telif hakkı 2025-2026 MovTery ve katkıda bulunanlar) tabanlı, resmi olmayan ve değiştirilmiş bir sürümdür. GPL-3.0 lisansı ile dağıtılır.\n\nZalith Launcher 2, başlatma çekirdeği olarak PojavLauncher kullanır. LWJGL, MobileGlues ve renderer bileşenleri gibi diğer açık kaynak parçalar, kendi yazarlarına ve lisanslarına aittir.\n\nSecco Launcher kaynak kodu:\nhttps://github.com/seccobody-art/Secco-Launcher\n\nOrijinal proje:\nhttps://github.com/ZalithLauncher/ZalithLauncher2\n\nMinecraft, Mojang Studios ve Microsoft şirketlerinin ticari markasıdır. Secco Launcher, Mojang veya Microsoft ile bağlantılı değildir.</string>
+    <string name="secco_unofficial_notice">Zalith Launcher 2 tabanlı resmi olmayan değiştirilmiş sürüm</string>
+</resources>
