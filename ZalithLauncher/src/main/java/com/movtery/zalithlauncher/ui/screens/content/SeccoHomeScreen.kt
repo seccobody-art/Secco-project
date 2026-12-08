@@ -72,6 +72,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -172,6 +173,7 @@ fun SeccoHomeScreen(
         var showPerformance by remember { mutableStateOf(false) }
         var showCrash by remember { mutableStateOf(false) }
         var showBackup by remember { mutableStateOf(false) }
+        var showCredits by remember { mutableStateOf(false) }
         var versionMenu by remember { mutableStateOf(false) }
         //Long press on a rail icon shows its name for a moment
         var hint by remember { mutableStateOf<RailFeature?>(null) }
@@ -471,6 +473,25 @@ fun SeccoHomeScreen(
                     text = stringResource(RailFeature.SERVERS.label),
                     onClick = { comingSoon = RailFeature.SERVERS }
                 )
+                                //Bottom right: credits button
+                InfoChip(
+                    modifier = Modifier.align(Alignment.BottomEnd),
+                    icon = R.drawable.ic_group_filled,
+                    text = stringResource(R.string.secco_credits_button),
+                    onClick = { showCredits = true }
+                )
+
+                //Always visible notice required by the Zalith Launcher 2 license
+                Text(
+                    text = stringResource(R.string.secco_unofficial_notice),
+                    color = Color.White.copy(alpha = 0.45f),
+                    fontSize = 10.sp,
+                    textAlign = TextAlign.Center,
+                    maxLines = 2,
+                    modifier = Modifier
+                        .align(Alignment.BottomCenter)
+                        .widthIn(max = 260.dp)
+                )
             }
         }
 
@@ -511,6 +532,22 @@ fun SeccoHomeScreen(
                 onDismiss = { showBackup = false }
             )
         }
+                if (showCredits) {
+            AlertDialog(
+                onDismissRequest = { showCredits = false },
+                title = { Text(stringResource(R.string.secco_credits_title)) },
+                text = {
+                    Column(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                        Text(stringResource(R.string.secco_credits_body))
+                    }
+                },
+                confirmButton = {
+                    TextButton(onClick = { showCredits = false }) {
+                        Text(stringResource(R.string.generic_confirm))
+                    }
+                }
+            )
+                }
     }
 }
 
